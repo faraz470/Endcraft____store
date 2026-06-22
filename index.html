@@ -1,0 +1,127 @@
+<div class="card">
+    <h2>💎 اسپانسر</h2>
+    <button class="info-btn" onclick="openRank(
+    '💎 اسپانسر',
+    '✈️ دسترسی به Fly<br>📦 دسترسی به Ender Chest<br>🏠 ۵ هوم<br>💰 ۱۵,۰۰۰ کوین<br>🏷️ تگ اختصاصی اسپانسر<br>⚡ اولویت ورود به سرور'
+    )">
+        ✨ مشاهده ویژگی‌ها
+    </button>
+
+    <a href="https://rubika.ir/Xjames666" class="buy-btn">
+        🛒 خرید رنک
+    </a>
+</div>
+<div id="rankModal" class="modal">
+    <div class="modal-box">
+        <h2 id="rankTitle"></h2>
+        <div id="rankFeatures"></div>
+
+        <a href="https://rubika.ir/Xjames666" class="buy-modal">
+            🛒 خرید این رنک
+        </a>
+
+        <button onclick="closeRank()">بستن</button>
+    </div>
+</div>
+<script>
+function openRank(title, features){
+    document.getElementById("rankTitle").innerHTML = title;
+    document.getElementById("rankFeatures").innerHTML = features;
+    document.getElementById("rankModal").style.display = "flex";
+}
+
+function closeRank(){
+    document.getElementById("rankModal").style.display = "none";
+}
+</script>
+body{
+    margin:0;
+    font-family:tahoma;
+    background:linear-gradient(
+    -45deg,
+    #4b0082,
+    #7b2cff,
+    #a855f7,
+    #5b21b6
+    );
+    background-size:400% 400%;
+    animation:bg 12s ease infinite;
+}
+
+@keyframes bg{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+.card{
+    background:rgba(255,255,255,0.12);
+    backdrop-filter:blur(12px);
+    border-radius:25px;
+    padding:20px;
+    transition:0.4s;
+    box-shadow:0 0 20px rgba(255,255,255,.2);
+}
+
+.card:hover{
+    transform:translateY(-10px) scale(1.04);
+    box-shadow:0 0 40px #d8b4fe;
+}
+
+.info-btn{
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:15px;
+    background:#9333ea;
+    color:white;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+.buy-btn{
+    display:block;
+    text-align:center;
+    text-decoration:none;
+    margin-top:10px;
+    padding:12px;
+    border-radius:15px;
+    background:white;
+    color:#6d28d9;
+    font-weight:bold;
+}
+
+.modal{
+    display:none;
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,.8);
+    justify-content:center;
+    align-items:center;
+}
+
+.modal-box{
+    width:90%;
+    max-width:550px;
+    background:white;
+    color:#4b0082;
+    padding:25px;
+    border-radius:25px;
+    text-align:right;
+}
+
+.buy-modal{
+    display:block;
+    text-align:center;
+    background:#7b2cff;
+    color:white;
+    text-decoration:none;
+    padding:12px;
+    border-radius:15px;
+    margin-top:15px;
+}
+<footer>
+📢 برای خرید رنک روی دکمه خرید کلیک کنید و در روبیکا به آیدی
+<b>@Xjames666</b>
+پیام دهید و سفارش خود را ثبت کنید.
+</footer>
